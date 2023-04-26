@@ -25,3 +25,6 @@ int main(){
   cout<<ans<<endl;
   
 }
+https://zhuanlan.zhihu.com/p/60175949
+
+2. https://zhuanlan.zhihu.com/p/248196495
